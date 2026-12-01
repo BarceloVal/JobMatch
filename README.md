@@ -84,10 +84,15 @@ The main objectives of this project were to:
 
 ## Project Status
 
-Academic portfolio project.
+Completed academic portfolio project.
 
-Setup instructions, screenshots and further technical
-documentation will be added as the repository is improved.
+The application was originally connected to a cloud-hosted
+backend API. The original cloud infrastructure has since
+been decommissioned, and a live demo is currently unavailable.
+
+The source code remains available for technical review,
+demonstrating the application's architecture, implementation
+and functionality.
 
 ## Author
 
